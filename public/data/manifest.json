@@ -1,9 +1,9 @@
 {
-  "generated": "2026-10-05",
+  "generated": "2026-12-01",
   "layers": {
     "air-quality": {
       "id": "air-quality",
-      "generated": "2026-10-05",
+      "generated": "2026-12-01",
       "count": 4994,
       "properties": [
         "value"
@@ -15,8 +15,8 @@
     },
     "betting": {
       "id": "betting",
-      "generated": "2026-10-05",
-      "count": 937,
+      "generated": "2026-12-01",
+      "count": 936,
       "source": "OpenStreetMap via Overpass API",
       "vintage": "OSM snapshot at generation date",
       "kind": "points",
@@ -24,8 +24,8 @@
     },
     "bike-parking": {
       "id": "bike-parking",
-      "generated": "2026-10-05",
-      "count": 26341,
+      "generated": "2026-12-01",
+      "count": 26289,
       "source": "OpenStreetMap via Overpass API",
       "vintage": "OSM snapshot at generation date",
       "kind": "points",
@@ -65,8 +65,8 @@
     },
     "coworking": {
       "id": "coworking",
-      "generated": "2026-10-05",
-      "count": 101,
+      "generated": "2026-12-01",
+      "count": 95,
       "source": "OpenStreetMap via Overpass API",
       "vintage": "OSM snapshot at generation date",
       "kind": "points",
@@ -74,13 +74,13 @@
     },
     "crime": {
       "id": "crime",
-      "generated": "2026-10-05",
+      "generated": "2026-12-01",
       "count": 4994,
       "properties": [
         "value"
       ],
       "source": "data.police.uk street-level crime, grid sampled and assigned to nearest LSOA centroid",
-      "vintage": "Police month 2026-08",
+      "vintage": "Police month 2026-09",
       "kind": "area",
       "file": "/data/crime.json"
     },
@@ -95,7 +95,7 @@
     },
     "flood-risk": {
       "id": "flood-risk",
-      "generated": "2026-10-05",
+      "generated": "2026-12-01",
       "count": 4994,
       "properties": [
         "value"
@@ -137,7 +137,7 @@
     },
     "house-prices": {
       "id": "house-prices",
-      "generated": "2026-10-05",
+      "generated": "2026-12-01",
       "count": 4994,
       "properties": [
         "value"
@@ -149,7 +149,7 @@
     },
     "imd": {
       "id": "imd",
-      "generated": "2026-10-05",
+      "generated": "2026-12-01",
       "count": 4994,
       "properties": [
         "imd",
@@ -170,8 +170,8 @@
     },
     "libraries": {
       "id": "libraries",
-      "generated": "2026-04-06",
-      "count": 185,
+      "generated": "2026-12-01",
+      "count": 187,
       "source": "OpenStreetMap via Overpass API",
       "vintage": "OSM snapshot at generation date",
       "kind": "points",
@@ -181,13 +181,13 @@
       "id": "lsoa-boundaries",
       "kind": "boundaries",
       "count": 4994,
-      "generated": "2026-10-05",
+      "generated": "2026-12-01",
       "vintage": "ONS LSOA December 2021 (BSC generalised)",
       "file": "/data/lsoa-boundaries.geojson"
     },
     "noise": {
       "id": "noise",
-      "generated": "2026-10-05",
+      "generated": "2026-12-01",
       "count": 4994,
       "properties": [
         "value"
@@ -208,7 +208,7 @@
     },
     "population-density": {
       "id": "population-density",
-      "generated": "2026-10-05",
+      "generated": "2026-12-01",
       "count": 4994,
       "properties": [
         "value"
@@ -220,7 +220,7 @@
     },
     "ptal": {
       "id": "ptal",
-      "generated": "2026-10-05",
+      "generated": "2026-12-01",
       "count": 4994,
       "properties": [
         "value"
@@ -232,7 +232,7 @@
     },
     "pubs": {
       "id": "pubs",
-      "generated": "2026-10-05",
+      "generated": "2026-12-01",
       "count": 1245,
       "source": "OpenStreetMap via Overpass API",
       "vintage": "OSM snapshot at generation date",
@@ -241,7 +241,7 @@
     },
     "rent": {
       "id": "rent",
-      "generated": "2026-10-05",
+      "generated": "2026-12-01",
       "count": 4994,
       "properties": [
         "value"
@@ -272,8 +272,8 @@
     },
     "supermarkets": {
       "id": "supermarkets",
-      "generated": "2026-10-05",
-      "count": 1407,
+      "generated": "2026-12-01",
+      "count": 1387,
       "source": "OpenStreetMap via Overpass API",
       "vintage": "OSM snapshot at generation date",
       "kind": "points",
@@ -281,7 +281,7 @@
     },
     "tube-rail": {
       "id": "tube-rail",
-      "generated": "2026-10-05",
+      "generated": "2026-12-01",
       "count": 715,
       "source": "OpenStreetMap via Overpass API",
       "vintage": "OSM snapshot at generation date",
@@ -299,8 +299,8 @@
     },
     "yoga": {
       "id": "yoga",
-      "generated": "2026-10-05",
-      "count": 133,
+      "generated": "2026-12-01",
+      "count": 134,
       "source": "OpenStreetMap via Overpass API",
       "vintage": "OSM snapshot at generation date",
       "kind": "points",
